@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" fill="none">
+  <rect width="1200" height="600" fill="#f8fafc"/>
+  
+  <!-- Background elements -->
+  <path d="M-100,300 C100,100 300,200 500,100 C700,0 900,100 1100,200 C1300,300 1500,100 1700,0 L1700,600 L-100,600 Z" fill="#2563eb" opacity="0.05"/>
+  <path d="M-100,400 C100,300 300,350 500,250 C700,150 900,200 1100,300 C1300,400 1500,300 1700,250 L1700,600 L-100,600 Z" fill="#2563eb" opacity="0.1"/>
+  
+  <!-- World map outline with network connections -->
+  <g transform="translate(150, 100) scale(0.8)">
+    <!-- Simplified world map outline -->
+    <path d="M100,200 C150,180 200,220 250,200 C300,180 350,190 400,180 C450,170 500,200 550,190 C600,180 650,170 700,190 C750,210 800,180 850,200 C900,220 950,200 1000,210" stroke="#2563eb" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+    
+    <!-- Connection points -->
+    <circle cx="150" cy="200" r="15" fill="#2563eb"/>
+    <circle cx="300" cy="180" r="15" fill="#2563eb"/>
+    <circle cx="450" cy="170" r="15" fill="#2563eb"/>
+    <circle cx="600" cy="180" r="15" fill="#2563eb"/>
+    <circle cx="750" cy="210" r="15" fill="#2563eb"/>
+    <circle cx="900" cy="220" r="15" fill="#2563eb"/>
+    
+    <!-- Connection lines -->
+    <path d="M150,200 L300,180" stroke="#2563eb" stroke-width="3" stroke-dasharray="10,5"/>
+    <path d="M300,180 L450,170" stroke="#2563eb" stroke-width="3" stroke-dasharray="10,5"/>
+    <path d="M450,170 L600,180" stroke="#2563eb" stroke-width="3" stroke-dasharray="10,5"/>
+    <path d="M600,180 L750,210" stroke="#2563eb" stroke-width="3" stroke-dasharray="10,5"/>
+    <path d="M750,210 L900,220" stroke="#2563eb" stroke-width="3" stroke-dasharray="10,5"/>
+    
+    <path d="M150,200 L600,180" stroke="#2563eb" stroke-width="2" stroke-dasharray="10,5"/>
+    <path d="M300,180 L750,210" stroke="#2563eb" stroke-width="2" stroke-dasharray="10,5"/>
+    <path d="M450,170 L900,220" stroke="#2563eb" stroke-width="2" stroke-dasharray="10,5"/>
+  </g>
+  
+  <!-- Business elements -->
+  <g transform="translate(250, 350)">
+    <!-- Car representation -->
+    <rect x="0" y="0" width="120" height="60" rx="20" fill="#2563eb"/>
+    <circle cx="30" cy="60" r="15" fill="#0f172a"/>
+    <circle cx="90" cy="60" r="15" fill="#0f172a"/>
+    <rect x="20" y="15" width="80" height="30" rx="5" fill="#f8fafc"/>
+  </g>
+  
+  <g transform="translate(450, 330)">
+    <!-- App/Tech representation -->
+    <rect x="0" y="0" width="100" height="160" rx="10" fill="#2563eb"/>
+    <rect x="10" y="10" width="80" height="120" rx="5" fill="#f8fafc"/>
+    <circle cx="50" cy="145" r="8" fill="#f8fafc"/>
+    <path d="M25,50 L75,50" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M25,70 L60,70" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M25,90 L70,90" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  
+  <g transform="translate(650, 350)">
+    <!-- E-Commerce representation -->
+    <rect x="0" y="0" width="120" height="100" rx="10" fill="#2563eb"/>
+    <path d="M20,20 L100,20 L90,60 L30,60 Z" fill="#f8fafc"/>
+    <circle cx="45" cy="80" r="8" fill="#f8fafc"/>
+    <circle cx="75" cy="80" r="8" fill="#f8fafc"/>
+    <path d="M75,20 L75,0 L45,0 L45,20" stroke="#2563eb" stroke-width="4"/>
+  </g>
+  
+  <!-- Global business concept text -->
+  <text x="600" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#2563eb">Global Solutions</text>
+  <text x="600" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#0f172a">Auto Trade • IT • E-Commerce</text>
+</svg>

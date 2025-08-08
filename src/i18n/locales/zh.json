@@ -1,0 +1,155 @@
+{
+  "header": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "我们的服务",
+    "clients": "客户与合作伙伴",
+    "contact": "联系我们",
+    "cta": "获取报价"
+  },
+  "hero": {
+    "title": "汽车贸易、IT和电子商务的全球解决方案",
+    "button": "立即开始"
+  },
+  "about": {
+    "title": "关于我们",
+    "history": "公司历史",
+    "historyText": "我们的公司成立于2015年，从本地业务发展成为服务全球客户的国际企业。",
+    "vision": "我们的愿景",
+    "visionText": "成为汽车、技术和电子商务领域领先的综合解决方案全球提供商。",
+    "mission": "我们的使命",
+    "missionText": "提供创新和可靠的解决方案，超越客户期望，同时保持最高质量和服务标准。",
+    "values": "我们的价值观",
+    "trust": "诚信",
+    "global": "全球思维",
+    "innovation": "创新",
+    "intro": "了解更多关于我们公司、我们的使命以及我们对卓越的承诺。"
+  },
+  "services": {
+    "title": "我们的服务",
+    "autoTrade": {
+      "title": "汽车进出口",
+      "description": "完整的汽车解决方案，包括运输、海关清关和分销。"
+    },
+    "appDev": {
+      "title": "IT和应用程序开发",
+      "description": "移动应用程序和网站开发，以及定制技术解决方案。"
+    },
+    "eCommerce": {
+      "title": "电子商务",
+      "description": "B2B和B2C销售平台，集成支付网关、库存管理和物流解决方案。"
+    },
+    "intro": "探索我们全面的服务范围，专为满足您的业务需求而设计",
+    "processTitle": "我们如何与您合作，在所有服务领域提供卓越的解决方案"
+  },
+  "whyUs": {
+    "title": "为什么选择我们",
+    "strategic": "战略位置",
+    "strategicText": "定位于最佳全球触及和运营。",
+    "partnerships": "国际合作伙伴关系",
+    "partnershipsText": "与全球行业领导者建立强大关系。",
+    "platform": "统一的多活动平台",
+    "platformText": "所有服务集成在一个平台上，体验无缝。",
+    "support": "持续技术支持",
+    "supportText": "为所有服务提供24/7全天候支持和维护。"
+  },
+  "clients": {
+    "title": "客户与合作伙伴",
+    "testimonials": "客户评价",
+    "intro": "了解我们与哪些全球公司合作，以及他们对我们服务的评价",
+    "partnersIntro": "我们与汽车、技术和电子商务领域的行业领导者合作，为全球客户提供全面的解决方案。",
+    "testimonialsIntro": "直接听取客户关于与全球解决方案合作体验的评价",
+    "caseStudiesIntro": "探索我们的服务如何帮助企业克服挑战并实现目标",
+    "caseStudy1": {
+      "title": "简化豪华车辆进口",
+      "description": "我们如何帮助一家领先的汽车经销商将进口时间减少40%并扩大其高档车辆产品。",
+      "category": "汽车贸易"
+    },
+    "caseStudy2": {
+      "title": "多平台应用成功案例",
+      "description": "开发一个跨平台应用，获得100万+下载量并改变了客户参与度。",
+      "category": "IT与应用开发"
+    },
+    "caseStudy3": {
+      "title": "全球电子商务扩张",
+      "description": "我们的B2B平台如何使区域制造商成功进入12个新的国际市场。",
+      "category": "电子商务解决方案"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "name": "姓名",
+    "email": "电子邮件",
+    "country": "国家",
+    "serviceType": "服务类型",
+    "message": "留言",
+    "submit": "提交",
+    "directContact": "直接联系",
+    "whatsapp": "WhatsApp",
+    "socialMedia": "社交媒体",
+    "intro": "与我们的团队联系，讨论您的特定需求以及我们如何提供帮助",
+    "thankYouMessage": "感谢您与我们联系。我们将尽快回复您。",
+    "socialMediaIntro": "在社交媒体上关注我们，获取最新动态、行业洞察和公司新闻"
+  },
+  "notFound": {
+    "message": "您查找的页面可能已被删除、更名或暂时不可用。"
+  },
+  "footer": {
+    "rights": "版权所有",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "address": "公司地址"
+  },
+  "newContent": {
+    "tagline1": "跨多个行业的创新解决方案，全球提供卓越服务",
+    "tagline2": "通过可靠性建立持久关系",
+    "tagline3": "拥抱多样性和全球机遇",
+    "tagline4": "不断发展和改进我们的解决方案",
+    "comprehensiveSolutions": "量身定制的综合解决方案，满足您在多个行业的业务需求",
+    "learnMore": "了解更多",
+    "discoverDifference": "发现我们与竞争对手的区别以及为什么全球客户信任我们",
+    "commitmentQuote": "我们对卓越和客户满意度的承诺推动着我们所做的一切，从我们的战略全球存在到我们持续的技术支持和创新",
+    "trustedWorldwide": "受到全球多个行业企业的信任",
+    "testimonialQuote": "自与全球解决方案合作以来，我们的电子商务平台转化率增长了200%。强烈推荐！",
+    "getInTouch": "与我们的团队联系，讨论您的特定需求以及我们如何提供帮助",
+    "phoneWhatsapp": "电话 / WhatsApp",
+    "email": "电子邮件",
+    "address": "地址",
+    "pause": "暂停",
+    "autoPlay": "自动播放",
+    "testimonials": {
+      "title": "客户评价",
+      "subtitle": "直接听取客户关于与全球解决方案合作体验的评价",
+      "testimonial1": {
+        "name": "Sarah Johnson",
+        "company": "Tech Innovators Inc.",
+        "quote": "与全球解决方案合作改变了我们的数字存在。他们的应用程序开发团队提供的解决方案超出了我们的期望，帮助我们进入了我们从未想过可能的新市场。"
+      },
+      "testimonial2": {
+        "name": "Mohammed Al-Farsi",
+        "company": "豪华汽车进口",
+        "quote": "这个团队提供的汽车进口服务是无与伦比的。高效、可靠，每一步都专业。他们帮助我们简化了运营，显著降低了成本，同时保持了质量。"
+      },
+      "testimonial3": {
+        "name": "Liu Wei",
+        "company": "全球商业伙伴",
+        "quote": "自与全球解决方案合作以来，我们的电子商务平台转化率增长了200%。他们对国际市场和消费者行为的理解对我们的增长战略非常宝贵。"
+      },
+      "testimonial4": {
+        "name": "Emily Rodriguez",
+        "company": "Rodriguez企业",
+        "quote": "多语言支持和国际专业知识使我们在新市场的扩张变得无缝和成功。他们团队对文化细微差别的关注帮助我们避免了潜在的陷阱，与新客户建立了真实的联系。"
+      },
+      "testimonial5": {
+        "name": "Jean-Pierre Dubois",
+        "company": "欧洲汽车",
+        "quote": "汽车进口过程得到了专业和细心的处理。对他们注重细节的印象非常深刻。"
+      },
+      "testimonial6": {
+        "name": "Aisha Al-Mansouri",
+        "company": "数字解决方案有限责任公司",
+        "quote": "他们的应用程序开发团队创造了我们设想的确切内容，按时且在预算内。卓越的服务！"
+      }
+    }
+  }
+}

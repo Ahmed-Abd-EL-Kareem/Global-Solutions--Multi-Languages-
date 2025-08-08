@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <g transform="translate(150, 100)">
+    <path d="M250,50 C350,50 450,150 450,250 C450,350 350,450 250,450 C150,450 50,350 50,250 C50,150 150,50 250,50 Z" fill="#2563eb" opacity="0.1"/>
+    <path d="M150,150 L350,150 L350,350 L150,350 L150,150 Z" fill="#2563eb"/>
+    <path d="M200,100 L400,100 L400,300 L350,300" fill="none" stroke="#2563eb" stroke-width="5" stroke-dasharray="10 5"/>
+    <rect x="180" y="180" width="50" height="50" rx="5" fill="#f8fafc"/>
+    <rect x="270" y="180" width="50" height="50" rx="5" fill="#f8fafc"/>
+    <rect x="180" y="270" width="50" height="50" rx="5" fill="#f8fafc"/>
+    <rect x="270" y="270" width="50" height="50" rx="5" fill="#f8fafc"/>
+    <circle cx="400" cy="350" r="40" fill="#2563eb"/>
+    <path d="M380,350 L420,350" stroke="#f8fafc" stroke-width="5" stroke-linecap="round"/>
+    <path d="M400,330 L400,370" stroke="#f8fafc" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2563eb" font-weight="bold">E-Commerce Expansion</text>
+</svg>

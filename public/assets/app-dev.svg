@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <g transform="translate(150, 100)">
+    <rect x="50" y="50" width="400" height="300" rx="15" fill="#2563eb"/>
+    <rect x="70" y="80" width="360" height="240" rx="5" fill="#f8fafc"/>
+    <circle cx="250" cy="65" r="7" fill="#f8fafc"/>
+    <path d="M150,150 L220,200 L150,250" stroke="#2563eb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M280,250 L350,250" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M470,200 C470,200 500,180 500,150 C500,120 470,100 470,100 L470,200 Z" fill="#2563eb"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2563eb" font-weight="bold">IT & App Development</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <g transform="translate(100, 50)">
+    <path d="M300,250 C300,250 500,150 550,250 C600,350 500,450 300,450 C100,450 0,350 50,250 C100,150 300,250 300,250 Z" fill="#2563eb" opacity="0.1"/>
+    <path d="M150,200 L150,400 L450,400 L450,200 L150,200 Z" fill="#2563eb"/>
+    <path d="M100,200 L500,200 L500,150 L100,150 L100,200 Z" fill="#2563eb" opacity="0.7"/>
+    <path d="M150,250 L250,250 L250,300 L150,300 L150,250 Z" fill="#f8fafc"/>
+    <path d="M280,250 L450,250 L450,260 L280,260 L280,250 Z" fill="#f8fafc"/>
+    <path d="M280,280 L430,280 L430,290 L280,290 L280,280 Z" fill="#f8fafc"/>
+    <path d="M280,310 L410,310 L410,320 L280,320 L280,310 Z" fill="#f8fafc"/>
+    <path d="M150,330 L450,330 L450,340 L150,340 L150,330 Z" fill="#f8fafc"/>
+    <path d="M150,360 L350,360 L350,370 L150,370 L150,360 Z" fill="#f8fafc"/>
+    <circle cx="300" cy="120" r="70" fill="#2563eb" opacity="0.2"/>
+    <path d="M270,100 L300,130 L330,100" stroke="#2563eb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M300,80 L300,130" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="550" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2563eb" font-weight="bold">Company History</text>
+</svg>

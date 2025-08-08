@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <g transform="translate(100, 50)">
+    <path d="M300,250 C300,250 500,150 550,250 C600,350 500,450 300,450 C100,450 0,350 50,250 C100,150 300,250 300,250 Z" fill="#2563eb" opacity="0.1"/>
+    <path d="M200,150 L400,150 L500,250 L500,400 L100,400 L100,250 L200,150 Z" fill="#2563eb"/>
+    <path d="M200,150 L200,250 L100,250" fill="none" stroke="#f8fafc" stroke-width="5"/>
+    <path d="M400,150 L400,250 L500,250" fill="none" stroke="#f8fafc" stroke-width="5"/>
+    <path d="M150,300 L450,300" stroke="#f8fafc" stroke-width="5" stroke-dasharray="15 10"/>
+    <path d="M250,200 L350,200" stroke="#f8fafc" stroke-width="5" stroke-linecap="round"/>
+    <path d="M200,350 L400,350" stroke="#f8fafc" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="300" cy="250" r="50" fill="#f8fafc"/>
+    <path d="M280,240 L300,260 L330,230" stroke="#2563eb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="400" y="550" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2563eb" font-weight="bold">About Our Company</text>
+</svg>

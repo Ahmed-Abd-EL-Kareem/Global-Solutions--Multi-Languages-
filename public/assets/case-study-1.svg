@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <g transform="translate(150, 100)">
+    <path d="M250,50 C350,50 450,150 450,250 C450,350 350,450 250,450 C150,450 50,350 50,250 C50,150 150,50 250,50 Z" fill="#2563eb" opacity="0.1"/>
+    <path d="M150,150 C150,150 200,100 250,150 C300,200 350,150 400,200 L400,350 L150,350 L150,150 Z" fill="#2563eb"/>
+    <circle cx="200" cy="200" r="25" fill="#f8fafc"/>
+    <circle cx="350" cy="250" r="25" fill="#f8fafc"/>
+    <path d="M175,200 L225,200" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M200,175 L200,225" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M325,250 L375,250" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2563eb" font-weight="bold">Luxury Vehicle Import</text>
+</svg>

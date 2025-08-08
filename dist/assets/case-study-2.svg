@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#f8fafc"/>
+  <g transform="translate(200, 100)">
+    <path d="M200,50 C280,50 360,130 360,210 C360,290 280,370 200,370 C120,370 40,290 40,210 C40,130 120,50 200,50 Z" fill="#2563eb" opacity="0.1"/>
+    <rect x="120" y="100" width="160" height="300" rx="20" fill="#2563eb"/>
+    <rect x="140" y="130" width="120" height="200" rx="5" fill="#f8fafc"/>
+    <circle cx="200" cy="360" r="15" fill="#f8fafc"/>
+    <path d="M170,165 L230,165" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M170,185 L210,185" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M170,225 L230,225" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M170,245 L200,245" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M170,285 L230,285" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <path d="M170,305 L215,305" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2563eb" font-weight="bold">Multi-Platform App</text>
+</svg>

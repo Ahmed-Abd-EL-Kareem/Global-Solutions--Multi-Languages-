@@ -1,0 +1,155 @@
+{
+  "header": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "services": "Nos Services",
+    "clients": "Clients & Partenaires",
+    "contact": "Contact",
+    "cta": "Demander un Devis"
+  },
+  "hero": {
+    "title": "Solutions Globales en Commerce Auto, IT, et E-Commerce",
+    "button": "Commencer Maintenant"
+  },
+  "about": {
+    "title": "À Propos de Nous",
+    "history": "Histoire de l'Entreprise",
+    "historyText": "Fondée en 2015, notre entreprise est passée d'une activité locale à une entreprise mondiale servant des clients dans le monde entier.",
+    "vision": "Notre Vision",
+    "visionText": "Devenir un fournisseur mondial de premier plan de solutions intégrées dans les secteurs de l'automobile, de la technologie et du commerce électronique.",
+    "mission": "Notre Mission",
+    "missionText": "Fournir des solutions innovantes et fiables qui dépassent les attentes des clients tout en maintenant les plus hauts standards de qualité et de service.",
+    "values": "Nos Valeurs",
+    "trust": "Confiance",
+    "global": "Mentalité Globale",
+    "innovation": "Innovation",
+    "intro": "En savoir plus sur notre entreprise, notre mission et notre engagement envers l'excellence."
+  },
+  "services": {
+    "title": "Nos Services",
+    "autoTrade": {
+      "title": "Import & Export Automobile",
+      "description": "Solutions automobiles complètes comprenant l'expédition, le dédouanement et la distribution."
+    },
+    "appDev": {
+      "title": "IT & Développement d'Applications",
+      "description": "Développement d'applications mobiles et de sites web, ainsi que des solutions techniques personnalisées."
+    },
+    "eCommerce": {
+      "title": "E-Commerce",
+      "description": "Plateformes de vente B2B et B2C avec passerelles de paiement intégrées, gestion des stocks et solutions d'expédition."
+    },
+    "intro": "Découvrez notre gamme complète de services conçus pour répondre à vos besoins commerciaux",
+    "processTitle": "Comment nous travaillons avec vous pour fournir des solutions exceptionnelles dans tous nos domaines de service"
+  },
+  "whyUs": {
+    "title": "Pourquoi Nous Choisir",
+    "strategic": "Emplacement Stratégique",
+    "strategicText": "Positionné pour une portée et des opérations mondiales optimales.",
+    "partnerships": "Partenariats Internationaux",
+    "partnershipsText": "Relations solides avec les leaders de l'industrie dans le monde entier.",
+    "platform": "Plateforme Multi-Activités Unifiée",
+    "platformText": "Tous les services intégrés sous une seule plateforme pour une expérience fluide.",
+    "support": "Support Technique Continu",
+    "supportText": "Support et maintenance 24/7 pour tous nos services."
+  },
+  "clients": {
+    "title": "Clients & Partenaires",
+    "testimonials": "Témoignages",
+    "intro": "Découvrez les entreprises mondiales avec lesquelles nous travaillons et ce qu'elles disent de nos services",
+    "partnersIntro": "Nous collaborons avec des leaders de l'industrie dans les secteurs de l'automobile, de la technologie et du commerce électronique pour offrir des solutions complètes à nos clients dans le monde entier.",
+    "testimonialsIntro": "Écoutez directement nos clients parler de leurs expériences de travail avec Solutions Globales",
+    "caseStudiesIntro": "Découvrez comment nos services ont aidé des entreprises à surmonter des défis et à atteindre leurs objectifs",
+    "caseStudy1": {
+      "title": "Rationalisation des Importations de Véhicules de Luxe",
+      "description": "Comment nous avons aidé un concessionnaire automobile de premier plan à réduire le temps d'importation de 40% et à élargir son offre de véhicules premium.",
+      "category": "Commerce Automobile"
+    },
+    "caseStudy2": {
+      "title": "Succès d'Application Multi-Plateforme",
+      "description": "Développement d'une application multi-plateforme qui a atteint plus d'un million de téléchargements et transformé l'engagement des clients.",
+      "category": "IT & Développement d'Applications"
+    },
+    "caseStudy3": {
+      "title": "Expansion E-Commerce Mondiale",
+      "description": "Comment notre plateforme B2B a permis à un fabricant régional d'entrer avec succès sur 12 nouveaux marchés internationaux.",
+      "category": "Solutions E-Commerce"
+    }
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "name": "Nom",
+    "email": "Email",
+    "country": "Pays",
+    "serviceType": "Type de Service",
+    "message": "Message",
+    "submit": "Envoyer",
+    "directContact": "Contact Direct",
+    "whatsapp": "WhatsApp",
+    "socialMedia": "Réseaux Sociaux",
+    "intro": "Contactez notre équipe pour discuter de vos besoins spécifiques et de la façon dont nous pouvons vous aider",
+    "thankYouMessage": "Merci de nous avoir contactés. Nous vous répondrons sous peu.",
+    "socialMediaIntro": "Suivez-nous sur les réseaux sociaux pour les dernières mises à jour, les informations sur l'industrie et les nouvelles de l'entreprise"
+  },
+  "notFound": {
+    "message": "La page que vous recherchez a peut-être été supprimée, son nom a été modifié ou elle est temporairement indisponible."
+  },
+  "footer": {
+    "rights": "Tous Droits Réservés",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation",
+    "address": "Adresse de l'Entreprise"
+  },
+  "newContent": {
+    "tagline1": "Solutions innovantes dans plusieurs industries, offrant l'excellence mondiale",
+    "tagline2": "Construire des relations durables grâce à la fiabilité",
+    "tagline3": "Embrasser la diversité et les opportunités mondiales",
+    "tagline4": "Évoluer et améliorer constamment nos solutions",
+    "comprehensiveSolutions": "Solutions complètes adaptées pour répondre aux besoins de votre entreprise dans plusieurs industries",
+    "learnMore": "En Savoir Plus",
+    "discoverDifference": "Découvrez ce qui nous distingue de la concurrence et pourquoi les clients nous font confiance dans le monde entier",
+    "commitmentQuote": "Notre engagement envers l'excellence et la satisfaction client motive tout ce que nous faisons, de notre présence stratégique mondiale à notre support technique continu et innovation",
+    "trustedWorldwide": "Fait confiance par les entreprises du monde entier dans plusieurs industries",
+    "testimonialQuote": "Notre plateforme e-commerce a connu une augmentation de 200% des taux de conversion depuis notre partenariat avec Solutions Globales. Très recommandé !",
+    "getInTouch": "Contactez notre équipe pour discuter de vos besoins spécifiques et de la façon dont nous pouvons vous aider",
+    "phoneWhatsapp": "Téléphone / WhatsApp",
+    "email": "Email",
+    "address": "Adresse",
+    "pause": "Pause",
+    "autoPlay": "Lecture Auto",
+    "testimonials": {
+      "title": "Ce que disent nos clients",
+      "subtitle": "Écoutez directement nos clients parler de leurs expériences avec Solutions Globales",
+      "testimonial1": {
+        "name": "Sarah Johnson",
+        "company": "Tech Innovators Inc.",
+        "quote": "Travailler avec Solutions Globales a transformé notre présence numérique. Leur équipe de développement d'applications a livré une solution qui a dépassé nos attentes et nous a aidés à atteindre de nouveaux marchés que nous n'aurions jamais pensé possibles."
+      },
+      "testimonial2": {
+        "name": "Mohammed Al-Farsi",
+        "company": "Import Auto de Luxe",
+        "quote": "Les services d'importation automobile fournis par cette équipe sont sans égal. Efficaces, fiables et professionnels à chaque étape. Ils nous ont aidés à rationaliser nos opérations et à réduire considérablement les coûts tout en maintenant la qualité."
+      },
+      "testimonial3": {
+        "name": "Liu Wei",
+        "company": "Partenaires Commerce Global",
+        "quote": "Notre plateforme e-commerce a connu une augmentation de 200% des taux de conversion depuis notre partenariat avec Solutions Globales. Leur compréhension des marchés internationaux et du comportement des consommateurs a été inestimable pour notre stratégie de croissance."
+      },
+      "testimonial4": {
+        "name": "Emily Rodriguez",
+        "company": "Entreprises Rodriguez",
+        "quote": "Le support multilingue et l'expertise internationale ont rendu notre expansion dans de nouveaux marchés transparente et réussie. L'attention de leur équipe aux nuances culturelles nous a aidés à éviter les pièges potentiels et à nous connecter authentiquement avec de nouveaux clients."
+      },
+      "testimonial5": {
+        "name": "Jean-Pierre Dubois",
+        "company": "Moteurs Européens",
+        "quote": "Le processus d'importation automobile a été géré avec expertise et soin. Très impressionné par leur attention aux détails."
+      },
+      "testimonial6": {
+        "name": "Aisha Al-Mansouri",
+        "company": "Solutions Numériques LLC",
+        "quote": "Leur équipe de développement d'applications a créé exactement ce que nous avions imaginé, à temps et dans le budget. Service exceptionnel !"
+      }
+    }
+  }
+}

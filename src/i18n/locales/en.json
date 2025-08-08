@@ -1,0 +1,155 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Our Services",
+    "clients": "Clients & Partners",
+    "contact": "Contact Us",
+    "cta": "Get a Quote"
+  },
+  "hero": {
+    "title": "Global Solutions in Auto Trade, IT, and eCommerce",
+    "button": "Start Now"
+  },
+  "about": {
+    "title": "About Us",
+    "history": "Company History",
+    "historyText": "Founded in 2015, our company has grown from a local business to a global enterprise serving clients worldwide.",
+    "vision": "Our Vision",
+    "visionText": "To be a leading global provider of integrated solutions across automotive, technology, and e-commerce sectors.",
+    "mission": "Our Mission",
+    "missionText": "Delivering innovative and reliable solutions that exceed customer expectations while maintaining the highest standards of quality and service.",
+    "values": "Our Values",
+    "trust": "Trust",
+    "global": "Global Mindset",
+    "innovation": "Innovation",
+    "intro": "Learn more about our company, our mission, and our commitment to excellence."
+  },
+  "services": {
+    "title": "Our Services",
+    "autoTrade": {
+      "title": "Car Import & Export",
+      "description": "Complete automotive solutions including shipping, customs clearance, and distribution."
+    },
+    "appDev": {
+      "title": "IT & App Development",
+      "description": "Mobile application and website development, along with custom technical solutions."
+    },
+    "eCommerce": {
+      "title": "E-Commerce",
+      "description": "B2B and B2C sales platforms with integrated payment gateways, inventory management, and shipping solutions."
+    },
+    "intro": "Explore our comprehensive range of services designed to meet your business needs",
+    "processTitle": "How we work with you to deliver exceptional solutions across all our service areas"
+  },
+  "whyUs": {
+    "title": "Why Choose Us",
+    "strategic": "Strategic Location",
+    "strategicText": "Positioned for optimal global reach and operations.",
+    "partnerships": "International Partnerships",
+    "partnershipsText": "Strong relationships with industry leaders worldwide.",
+    "platform": "Unified Multi-Activity Platform",
+    "platformText": "All services integrated under one platform for seamless experience.",
+    "support": "Continuous Technical Support",
+    "supportText": "24/7 support and maintenance for all our services."
+  },
+  "clients": {
+    "title": "Clients & Partners",
+    "testimonials": "Testimonials",
+    "intro": "Learn about the global companies we work with and what they have to say about our services",
+    "partnersIntro": "We collaborate with industry leaders across automotive, technology, and e-commerce sectors to deliver comprehensive solutions to our clients worldwide.",
+    "testimonialsIntro": "Hear directly from our clients about their experiences working with Global Solutions",
+    "caseStudiesIntro": "Explore how our services have helped businesses overcome challenges and achieve their goals",
+    "caseStudy1": {
+      "title": "Streamlining Luxury Vehicle Imports",
+      "description": "How we helped a leading automotive dealer reduce import time by 40% and expand their premium vehicle offerings.",
+      "category": "Automotive Trade"
+    },
+    "caseStudy2": {
+      "title": "Multi-Platform App Success",
+      "description": "Developing a cross-platform application that achieved 1M+ downloads and transformed customer engagement.",
+      "category": "IT & App Development"
+    },
+    "caseStudy3": {
+      "title": "Global E-Commerce Expansion",
+      "description": "How our B2B platform enabled a regional manufacturer to successfully enter 12 new international markets.",
+      "category": "E-Commerce Solutions"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "name": "Name",
+    "email": "Email",
+    "country": "Country",
+    "serviceType": "Service Type",
+    "message": "Message",
+    "submit": "Submit",
+    "directContact": "Direct Contact",
+    "whatsapp": "WhatsApp",
+    "socialMedia": "Social Media",
+    "intro": "Get in touch with our team to discuss your specific needs and how we can help",
+    "thankYouMessage": "Thank you for contacting us. We'll get back to you shortly.",
+    "socialMediaIntro": "Follow us on social media for the latest updates, industry insights, and company news"
+  },
+  "notFound": {
+    "message": "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable."
+  },
+  "footer": {
+    "rights": "All Rights Reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "address": "Company Address"
+  },
+  "newContent": {
+    "tagline1": "Innovative solutions across multiple industries, delivering excellence worldwide",
+    "tagline2": "Building lasting relationships through reliability",
+    "tagline3": "Embracing diversity and global opportunities",
+    "tagline4": "Constantly evolving and improving our solutions",
+    "comprehensiveSolutions": "Comprehensive solutions tailored to meet your business needs across multiple industries",
+    "learnMore": "Learn More",
+    "discoverDifference": "Discover what sets us apart from the competition and why clients trust us worldwide",
+    "commitmentQuote": "Our commitment to excellence and customer satisfaction drives everything we do, from our strategic global presence to our continuous technical support and innovation",
+    "trustedWorldwide": "Trusted by businesses worldwide across multiple industries",
+    "testimonialQuote": "Our e-commerce platform has seen a 200% increase in conversion rates since partnering with Global Solutions. Highly recommended!",
+    "getInTouch": "Get in touch with our team to discuss your specific needs and how we can help",
+    "phoneWhatsapp": "Phone / WhatsApp",
+    "email": "Email",
+    "address": "Address",
+    "pause": "Pause",
+    "autoPlay": "Auto Play",
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "subtitle": "Hear directly from our clients about their experiences with Global Solutions",
+      "testimonial1": {
+        "name": "Sarah Johnson",
+        "company": "Tech Innovators Inc.",
+        "quote": "Working with Global Solutions transformed our digital presence. Their app development team delivered a solution that exceeded our expectations and helped us reach new markets we never thought possible."
+      },
+      "testimonial2": {
+        "name": "Mohammed Al-Farsi",
+        "company": "Luxury Auto Imports",
+        "quote": "The automotive import services provided by this team are second to none. Efficient, reliable, and professional at every step. They've helped us streamline our operations and significantly reduce costs while maintaining quality."
+      },
+      "testimonial3": {
+        "name": "Liu Wei",
+        "company": "Global Commerce Partners",
+        "quote": "Our e-commerce platform has seen a 200% increase in conversion rates since partnering with Global Solutions. Their understanding of international markets and consumer behavior has been invaluable to our growth strategy."
+      },
+      "testimonial4": {
+        "name": "Emily Rodriguez",
+        "company": "Rodriguez Enterprises",
+        "quote": "The multi-language support and international expertise made our expansion into new markets seamless and successful. Their team's attention to cultural nuances has helped us avoid potential pitfalls and connect authentically with new customers."
+      },
+      "testimonial5": {
+        "name": "Jean-Pierre Dubois",
+        "company": "European Motors",
+        "quote": "The automotive import process was handled with expertise and care. Very impressed with their attention to detail."
+      },
+      "testimonial6": {
+        "name": "Aisha Al-Mansouri",
+        "company": "Digital Solutions LLC",
+        "quote": "Their app development team created exactly what we envisioned, on time and within budget. Exceptional service!"
+      }
+    }
+  }
+}

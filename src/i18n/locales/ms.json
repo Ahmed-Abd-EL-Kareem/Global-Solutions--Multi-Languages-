@@ -1,0 +1,155 @@
+{
+  "header": {
+    "home": "Laman Utama",
+    "about": "Tentang Kami",
+    "services": "Perkhidmatan Kami",
+    "clients": "Pelanggan & Rakan Kongsi",
+    "contact": "Hubungi Kami",
+    "cta": "Dapatkan Sebut Harga"
+  },
+  "hero": {
+    "title": "Penyelesaian Global dalam Perdagangan Auto, IT, dan E-dagang",
+    "button": "Mula Sekarang"
+  },
+  "about": {
+    "title": "Tentang Kami",
+    "history": "Sejarah Syarikat",
+    "historyText": "Ditubuhkan pada tahun 2015, syarikat kami telah berkembang daripada perniagaan tempatan kepada perusahaan global yang melayani pelanggan di seluruh dunia.",
+    "vision": "Visi Kami",
+    "visionText": "Menjadi penyedia global terkemuka untuk penyelesaian bersepadu merentas sektor automotif, teknologi, dan e-dagang.",
+    "mission": "Misi Kami",
+    "missionText": "Menyampaikan penyelesaian inovatif dan boleh dipercayai yang melebihi jangkaan pelanggan sambil mengekalkan standard kualiti dan perkhidmatan tertinggi.",
+    "values": "Nilai-Nilai Kami",
+    "trust": "Kepercayaan",
+    "global": "Pemikiran Global",
+    "innovation": "Inovasi",
+    "intro": "Ketahui lebih lanjut tentang syarikat kami, misi kami, dan komitmen kami terhadap kecemerlangan."
+  },
+  "services": {
+    "title": "Perkhidmatan Kami",
+    "autoTrade": {
+      "title": "Import & Eksport Kereta",
+      "description": "Penyelesaian automotif lengkap termasuk penghantaran, penjelasan kastam, dan pengedaran."
+    },
+    "appDev": {
+      "title": "IT & Pembangunan Aplikasi",
+      "description": "Pembangunan aplikasi mudah alih dan laman web, serta penyelesaian teknikal yang disesuaikan."
+    },
+    "eCommerce": {
+      "title": "E-Dagang",
+      "description": "Platform jualan B2B dan B2C dengan gerbang pembayaran bersepadu, pengurusan inventori, dan penyelesaian penghantaran."
+    },
+    "intro": "Terokai rangkaian perkhidmatan komprehensif kami yang direka untuk memenuhi keperluan perniagaan anda",
+    "processTitle": "Bagaimana kami bekerja dengan anda untuk memberikan penyelesaian luar biasa di semua bidang perkhidmatan kami"
+  },
+  "whyUs": {
+    "title": "Mengapa Memilih Kami",
+    "strategic": "Lokasi Strategik",
+    "strategicText": "Diposisikan untuk jangkauan dan operasi global yang optimum.",
+    "partnerships": "Perkongsian Antarabangsa",
+    "partnershipsText": "Hubungan yang kuat dengan pemimpin industri di seluruh dunia.",
+    "platform": "Platform Multi-Aktiviti Bersatu",
+    "platformText": "Semua perkhidmatan disepadukan di bawah satu platform untuk pengalaman lancar.",
+    "support": "Sokongan Teknikal Berterusan",
+    "supportText": "Sokongan dan penyelenggaraan 24/7 untuk semua perkhidmatan kami."
+  },
+  "clients": {
+    "title": "Pelanggan & Rakan Kongsi",
+    "testimonials": "Testimoni",
+    "intro": "Ketahui tentang syarikat global yang kami bekerjasama dan apa yang mereka katakan tentang perkhidmatan kami",
+    "partnersIntro": "Kami bekerjasama dengan pemimpin industri merentas sektor automotif, teknologi, dan e-dagang untuk memberikan penyelesaian komprehensif kepada pelanggan kami di seluruh dunia.",
+    "testimonialsIntro": "Dengar secara langsung daripada pelanggan kami tentang pengalaman mereka bekerja dengan Penyelesaian Global",
+    "caseStudiesIntro": "Terokai bagaimana perkhidmatan kami telah membantu perniagaan mengatasi cabaran dan mencapai matlamat mereka",
+    "caseStudy1": {
+      "title": "Memudahkan Import Kenderaan Mewah",
+      "description": "Bagaimana kami membantu pengedar automotif terkemuka mengurangkan masa import sebanyak 40% dan memperluaskan tawaran kenderaan premium mereka.",
+      "category": "Perdagangan Automotif"
+    },
+    "caseStudy2": {
+      "title": "Kejayaan Aplikasi Multi-Platform",
+      "description": "Membangunkan aplikasi merentas platform yang mencapai lebih 1 juta muat turun dan mengubah penglibatan pelanggan.",
+      "category": "IT & Pembangunan Aplikasi"
+    },
+    "caseStudy3": {
+      "title": "Pengembangan E-Dagang Global",
+      "description": "Bagaimana platform B2B kami membolehkan pengeluar serantau berjaya memasuki 12 pasaran antarabangsa baharu.",
+      "category": "Penyelesaian E-Dagang"
+    }
+  },
+  "contact": {
+    "title": "Hubungi Kami",
+    "name": "Nama",
+    "email": "E-mel",
+    "country": "Negara",
+    "serviceType": "Jenis Perkhidmatan",
+    "message": "Mesej",
+    "submit": "Hantar",
+    "directContact": "Hubungan Langsung",
+    "whatsapp": "WhatsApp",
+    "socialMedia": "Media Sosial",
+    "intro": "Hubungi pasukan kami untuk membincangkan keperluan khusus anda dan bagaimana kami dapat membantu",
+    "thankYouMessage": "Terima kasih kerana menghubungi kami. Kami akan menghubungi anda tidak lama lagi.",
+    "socialMediaIntro": "Ikuti kami di media sosial untuk kemas kini terkini, pandangan industri, dan berita syarikat"
+  },
+  "notFound": {
+    "message": "Halaman yang anda cari mungkin telah dialih keluar, namanya telah berubah, atau tidak tersedia untuk sementara waktu."
+  },
+  "footer": {
+    "rights": "Hak Cipta Terpelihara",
+    "privacy": "Dasar Privasi",
+    "terms": "Syarat Penggunaan",
+    "address": "Alamat Syarikat"
+  },
+  "newContent": {
+    "tagline1": "Penyelesaian inovatif merentas pelbagai industri, menyampaikan kecemerlangan di seluruh dunia",
+    "tagline2": "Membina hubungan yang berkekalan melalui kebolehpercayaan",
+    "tagline3": "Menerima kepelbagaian dan peluang global",
+    "tagline4": "Sentiasa berkembang dan memperbaiki penyelesaian kami",
+    "comprehensiveSolutions": "Penyelesaian komprehensif yang disesuaikan untuk memenuhi keperluan perniagaan anda merentas pelbagai industri",
+    "learnMore": "Ketahui Lebih Lanjut",
+    "discoverDifference": "Temui apa yang membezakan kami daripada persaingan dan mengapa pelanggan mempercayai kami di seluruh dunia",
+    "commitmentQuote": "Komitmen kami terhadap kecemerlangan dan kepuasan pelanggan mendorong segala yang kami lakukan, dari kehadiran global strategik kami kepada sokongan teknikal berterusan dan inovasi",
+    "trustedWorldwide": "Dipercayai oleh perniagaan di seluruh dunia merentas pelbagai industri",
+    "testimonialQuote": "Platform e-dagang kami telah menyaksikan peningkatan 200% dalam kadar penukaran sejak bekerjasama dengan Penyelesaian Global. Sangat disyorkan!",
+    "getInTouch": "Hubungi pasukan kami untuk membincangkan keperluan khusus anda dan bagaimana kami dapat membantu",
+    "phoneWhatsapp": "Telefon / WhatsApp",
+    "email": "E-mel",
+    "address": "Alamat",
+    "pause": "Jeda",
+    "autoPlay": "Main Automatik",
+    "testimonials": {
+      "title": "Apa Kata Pelanggan Kami",
+      "subtitle": "Dengar secara langsung daripada pelanggan kami tentang pengalaman mereka dengan Penyelesaian Global",
+      "testimonial1": {
+        "name": "Sarah Johnson",
+        "company": "Tech Innovators Inc.",
+        "quote": "Bekerjasama dengan Penyelesaian Global telah mengubah kehadiran digital kami. Pasukan pembangunan aplikasi mereka telah menyampaikan penyelesaian yang melebihi jangkaan kami dan membantu kami mencapai pasaran baharu yang kami tidak pernah fikirkan mungkin."
+      },
+      "testimonial2": {
+        "name": "Mohammed Al-Farsi",
+        "company": "Import Auto Mewah",
+        "quote": "Perkhidmatan import automotif yang disediakan oleh pasukan ini tiada tandingan. Cekap, boleh dipercayai dan profesional pada setiap langkah. Mereka telah membantu kami memudahkan operasi kami dan mengurangkan kos dengan ketara sambil mengekalkan kualiti."
+      },
+      "testimonial3": {
+        "name": "Liu Wei",
+        "company": "Rakan Kongsi Perdagangan Global",
+        "quote": "Platform e-dagang kami telah menyaksikan peningkatan 200% dalam kadar penukaran sejak bekerjasama dengan Penyelesaian Global. Pemahaman mereka tentang pasaran antarabangsa dan tingkah laku pengguna telah menjadi sangat berharga untuk strategi pertumbuhan kami."
+      },
+      "testimonial4": {
+        "name": "Emily Rodriguez",
+        "company": "Perniagaan Rodriguez",
+        "quote": "Sokongan berbilang bahasa dan kepakaran antarabangsa telah menjadikan pengembangan kami ke pasaran baharu lancar dan berjaya. Perhatian pasukan mereka terhadap nuansa budaya telah membantu kami mengelakkan perangkap berpotensi dan berhubung secara autentik dengan pelanggan baharu."
+      },
+      "testimonial5": {
+        "name": "Jean-Pierre Dubois",
+        "company": "Motor Eropah",
+        "quote": "Proses import automotif telah diuruskan dengan kepakaran dan penjagaan. Sangat terkesan dengan perhatian mereka terhadap butiran."
+      },
+      "testimonial6": {
+        "name": "Aisha Al-Mansouri",
+        "company": "Penyelesaian Digital LLC",
+        "quote": "Pasukan pembangunan aplikasi mereka telah mencipta tepat apa yang kami bayangkan, tepat pada masanya dan dalam bajet. Perkhidmatan yang luar biasa!"
+      }
+    }
+  }
+}
