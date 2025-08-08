@@ -10,8 +10,8 @@ import {
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Car, Monitor, ShoppingBag } from "lucide-react";
 // Import directly from public assets
-import autoTradeIcon from "/assets/auto-trade.svg";
-import appDevIcon from "/assets/app-dev.svg";
+import autoTradeIcon from "/assets/case-study-1.svg";
+import appDevIcon from "/assets/e-commerce.svg";
 import eCommerceIcon from "/assets/e-commerce.svg";
 
 const ServicesSection = () => {
